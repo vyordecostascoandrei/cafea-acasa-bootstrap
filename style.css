@@ -1,0 +1,45 @@
+/* Doar ce Bootstrap nu are: paleta cafea, fontul serif și efectul de hover.
+   Culorile sunt trimise prin variabilele CSS ale Bootstrap (--bs-*). */
+:root {
+    --cafea: #4a2c1d;
+    --caramel: #b5651d;
+
+    --bs-body-bg: #f4efe6;
+    --bs-body-font-family: Verdana, Geneva, sans-serif;
+    --bs-border-color: #e3d5c3;
+    --bs-white-rgb: 255, 250, 242; /* .bg-white devine crem deschis */
+}
+
+.font-serif {
+    font-family: Georgia, "Times New Roman", serif;
+    color: var(--cafea);
+}
+
+.products {
+    max-width: 960px;
+}
+
+.product {
+    --bs-border-color: var(--caramel); /* bordura de sus a cardului */
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.product:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 28px rgba(74, 44, 29, 0.2) !important;
+}
+
+.price {
+    color: var(--caramel);
+}
+
+.btn-product {
+    --bs-btn-color: var(--cafea);
+    --bs-btn-border-color: var(--cafea);
+    --bs-btn-hover-color: #fffaf2;
+    --bs-btn-hover-bg: var(--cafea);
+    --bs-btn-hover-border-color: var(--cafea);
+    --bs-btn-active-color: #fffaf2;
+    --bs-btn-active-bg: var(--cafea);
+    --bs-btn-active-border-color: var(--cafea);
+}
